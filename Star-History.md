@@ -1,0 +1,1 @@
+[![Star History](https://hangxie.github.io/parquet-tools/star-history.png)](https://hangxie.github.io/parquet-tools/star-history.html)
